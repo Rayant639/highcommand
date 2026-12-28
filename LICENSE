@@ -1,0 +1,103 @@
+HIGHCOMMAND - PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Rayant639. All rights reserved.
+Tutti i diritti riservati.
+
+This repository and every file in it (including loader.lua, autoplay.lua,
+README.md and any updates) are proprietary software owned by Rayant639.
+============================================================
+
+1. ENGLISH
+
+1.1 No open-source license is granted. The code is NOT free software and is
+NOT released under MIT, GPL, Apache or any other open-source license.
+
+1.2 Limited permission. A single, personal, non-exclusive, non-transferable,
+revocable license is granted only to the individual whose hardware ID (HWID)
+is present in the WHITELIST table of loader.lua. This license permits use
+for private, non-commercial purposes and has no expiry until revoked in
+writing by the copyright holder.
+
+1.3 Prohibited acts. Without prior written permission from Rayant639, you may
+NOT:
+  (a) copy, mirror, fork, re-upload or redistribute the code or any part of it;
+  (b) publish or share it on GitHub, Discord, Telegram, forums, pastebins,
+      file hosts, YouTube, TikTok or any other platform;
+  (c) sell, resell, rent, lease, license, monetize or include it in any paid
+      or ad-supported product or service;
+  (d) modify, translate, refactor, merge or create derivative works;
+  (e) decompile, disassemble, or otherwise attempt to derive source code,
+      except to the extent such restriction is prohibited by applicable law;
+  (f) remove, alter or obscure any copyright notice, license text or author
+      attribution;
+  (g) bypass, disable or share a bypass of the HWID whitelist or any other
+      access control.
+
+1.4 Enforcement. Unauthorized copies or redistributions infringe copyright
+and will be reported for takedown under:
+  - the U.S. Digital Millennium Copyright Act, 17 U.S.C. section 512;
+  - Directive 2001/29/EC on the harmonisation of certain aspects of
+    copyright and related rights in the information society;
+  - the Berne Convention for the Protection of Literary and Artistic Works;
+  - Italian Law no. 633 of 22 April 1941 on the protection of copyright.
+Copyright in this work arises automatically on creation and does not depend
+on registration or on the presence of a notice.
+
+1.5 Third-party components. The Rayfield UI is loaded at runtime from its
+own publisher (sirius.menu/rayfield) under its own license and is not part
+of this repository. Roblox, Delta and any other platform are governed by
+their own terms of service. This license applies only to the original code
+in this repository.
+
+1.6 No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+1.7 Permission requests: contact Rayant639 on GitHub.
+
+2. ITALIANO
+
+2.1 Nessuna licenza open source viene concessa. Il codice NON e' software
+libero e NON e' rilasciato sotto licenza MIT, GPL, Apache o simile.
+
+2.2 Permesso limitato. Viene concessa una licenza personale, non esclusiva,
+non trasferibile e revocabile al solo soggetto il cui hardware ID (HWID) e'
+presente nella tabella WHITELIST di loader.lua, per uso privato e non
+commerciale, senza scadenza fino a revoca scritta del titolare dei diritti.
+
+2.3 Atti vietati. Senza autorizzazione scritta di Rayant639 e' VIETATO:
+  (a) copiare, duplicare, specchiare, forkare, ricaricare o ridistribuire il
+      codice o parti di esso;
+  (b) pubblicarlo o condividerlo su GitHub, Discord, Telegram, forum,
+      pastebin, file host, YouTube, TikTok o altre piattaforme;
+  (c) venderlo, rivenderlo, noleggiarlo, concederlo in licenza o inserirlo in
+      prodotti o servizi a pagamento o sostenuti da pubblicita';
+  (d) modificarlo, tradurlo, rifattorizzarlo, fonderlo o creare opere derivate;
+  (e) decompilarlo, disassemblarlo o tentare di ricavarne il codice sorgente,
+      salvo nei limiti in cui tale restrizione sia vietata dalla legge;
+  (f) rimuovere, alterare o nascondere avvisi di copyright, testo della
+      licenza o attribuzione dell'autore;
+  (g) aggirare, disattivare o condividere un aggiramento della whitelist HWID
+      o di altri controlli di accesso.
+
+2.4 Tutela. Copie o ridistribuzioni non autorizzate violano il diritto
+d'autore e saranno segnalate per la rimozione ai sensi del DMCA (17 U.S.C.
+sezione 512), della Direttiva 2001/29/CE, della Convenzione di Berna e della
+Legge 22 aprile 1941 n. 633 sul diritto d'autore. Il diritto d'autore su
+quest'opera nasce automaticamente al momento della creazione e non richiede
+registrazione ne' avviso.
+
+2.5 Componenti di terzi. La UI Rayfield viene caricata a runtime dal suo
+editore (sirius.menu/rayfield) con la propria licenza e non fa parte di
+questo repository. Roblox, Delta e le altre piattaforme sono regolati dai
+rispettivi termini di servizio. Questa licenza si applica solo al codice
+originale presente in questo repository.
+
+2.6 Nessuna garanzia. IL SOFTWARE VIENE FORNITO "COSI' COM'E'", SENZA ALCUNA
+GARANZIA ESPRESSA O IMPLICITA, INCLUSE QUELLE DI COMMERCIABILITA', IDONEITA'
+A SCOPI PARTICOLARI E NON VIOLAZIONE DI DIRITTI ALTRUI. IN NESSUN CASO
+L'AUTORE SARA' RESPONSABILE PER DANNI O ALTRE RESPONSABILITA' DERIVANTI
+DALL'USO DEL SOFTWARE.
+
+2.7 Richieste di autorizzazione: contattare Rayant639 su GitHub.
